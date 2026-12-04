@@ -1,24 +1,5 @@
 # Hi, I'm Naif Aljohani
 
-**Electronics hardware engineer and instructor**, Certified PCB Designer (CID).
-
-I design circuit boards, write firmware for microcontrollers, and build digital logic in Verilog/VHDL.
-I teach electronics at Yanbu College of Applied Technology in Saudi Arabia.
-
-🌐 [naifaljohani.com](https://naifaljohani.com/)
-
----
-
-## What I work with
-
-| Area | Tools |
-|------|-------|
-| PCB design | Altium Designer, KiCad |
-| Firmware | C, Microchip PIC (XC8), ESP32 |
-| Digital design | Verilog, VHDL, ModelSim, DE1-SoC (Cyclone V) |
-
----
-
 ## Featured projects
 
 <table>
