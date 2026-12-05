@@ -15,7 +15,7 @@ An open-source learning platform for basic robotics concepts, based on the ESP32
 <td width="50%" valign="top">
 
 ### [pic-load](https://github.com/naifaljohani/pic-load)
-An electronic DC load with a PIC microcontroller and a MOSFET power stage. Open hardware under CERN-OHL-P.
+An electronic DC load with a PIC microcontroller and a MOSFET power stage.
 
 <img src="https://raw.githubusercontent.com/naifaljohani/pic-load/main/docs/job1.gif" alt="pic-load PCB 3D view" width="100%">
 
@@ -24,10 +24,10 @@ An electronic DC load with a PIC microcontroller and a MOSFET power stage. Open 
 <tr>
 <td width="50%" valign="top">
 
-### [udacity-projects](https://github.com/naifaljohani/udacity-projects)
-My projects from the Udacity Flying Car and Autonomous Flight Engineer Nanodegree: a drone mission state machine, A* path planning, cascaded PID control and an EKF estimator.
+### [lorenz-attractor](https://github.com/naifaljohani/lorenz-attractor)
+A Lorenz attractor solver in Verilog that does one fixed-point Euler step per clock cycle. Simulated in ModelSim for the DE1-SoC.
 
-<img src="https://raw.githubusercontent.com/naifaljohani/udacity-projects/master/media/motion_planning_flight.gif" alt="udacity-projects motion planning flight" width="100%">
+<img src="https://raw.githubusercontent.com/naifaljohani/lorenz-attractor/main/docs/lorenz_3d.gif" alt="Lorenz attractor from the Verilog simulation" width="100%">
 
 </td>
 <td width="50%" valign="top">
