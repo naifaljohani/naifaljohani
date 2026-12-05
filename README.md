@@ -1,5 +1,3 @@
-# Hi, I'm Naif Aljohani
-
 ## Featured projects
 
 <table>
