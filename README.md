@@ -7,7 +7,7 @@
 <td width="50%" valign="top">
 
 ### [aboalrobotat](https://github.com/naifaljohani/aboalrobotat)
-A robot board based on the ESP32-S2-SOLO module, with motor drivers and an IMU. Designed in Altium.
+An open-source learning platform for basic robotics concepts, based on the ESP32. It builds a 4WD robot and a balancing robot with basic DC motors.
 
 <img src="https://raw.githubusercontent.com/naifaljohani/aboalrobotat/main/media/pcb_3d.gif" alt="aboalrobotat PCB 3D view" width="100%">
 
