@@ -14,10 +14,10 @@ A robot board based on the ESP32-S2-SOLO module, with motor drivers and an IMU. 
 </td>
 <td width="50%" valign="top">
 
-### [st7920-i2c-glcd](https://github.com/naifaljohani/st7920-i2c-glcd)
-A portable C driver for ST7920 128×64 graphic LCDs over a PCF8574 I2C expander, with text, graphics and partial updates.
+### [pic-load](https://github.com/naifaljohani/pic-load)
+An electronic DC load with a PIC microcontroller, a MOSFET power stage and a PC GUI. Open hardware under CERN-OHL-P.
 
-<img src="https://raw.githubusercontent.com/naifaljohani/st7920-i2c-glcd/main/docs/demo.gif" alt="ST7920 GLCD demo" width="100%">
+<img src="https://raw.githubusercontent.com/naifaljohani/pic-load/main/docs/job1.gif" alt="pic-load PCB 3D view" width="100%">
 
 </td>
 </tr>
@@ -32,10 +32,10 @@ A Lorenz attractor solver in Verilog that does one fixed-point Euler step per cl
 </td>
 <td width="50%" valign="top">
 
-### [pic-load](https://github.com/naifaljohani/pic-load)
-An electronic DC load with a PIC microcontroller, a MOSFET power stage and a PC GUI. Open hardware under CERN-OHL-P.
+### [st7920-i2c-glcd](https://github.com/naifaljohani/st7920-i2c-glcd)
+A portable C driver for ST7920 128×64 graphic LCDs over a PCF8574 I2C expander, with text, graphics and partial updates.
 
-<img src="https://raw.githubusercontent.com/naifaljohani/pic-load/main/docs/job1.gif" alt="pic-load PCB 3D view" width="100%">
+<img src="https://raw.githubusercontent.com/naifaljohani/st7920-i2c-glcd/main/docs/demo.gif" alt="ST7920 GLCD demo" width="100%">
 
 </td>
 </tr>
