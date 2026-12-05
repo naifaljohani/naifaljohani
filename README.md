@@ -7,7 +7,7 @@
 <td width="50%" valign="top">
 
 ### [aboalrobotat](https://github.com/naifaljohani/aboalrobotat)
-An open-source learning platform for basic robotics concepts, based on the ESP32. It builds a 4WD robot and a balancing robot with basic DC motors.
+An open-source learning platform for basic robotics concepts, based on the ESP32. It builds a 4WD robot and a balancing robot with basic DC motors. It runs on AA batteries or a USB-C power bank, and is programmed over USB-C.
 
 <img src="https://raw.githubusercontent.com/naifaljohani/aboalrobotat/main/media/pcb_3d.gif" alt="aboalrobotat PCB 3D view" width="100%">
 
