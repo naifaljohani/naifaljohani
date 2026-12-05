@@ -24,14 +24,6 @@ An electronic DC load with a PIC microcontroller, a MOSFET power stage and a PC 
 <tr>
 <td width="50%" valign="top">
 
-### [lorenz-attractor](https://github.com/naifaljohani/lorenz-attractor)
-A Lorenz attractor solver in Verilog that does one fixed-point Euler step per clock cycle. Simulated in ModelSim for the DE1-SoC.
-
-<img src="https://raw.githubusercontent.com/naifaljohani/lorenz-attractor/main/docs/lorenz_3d.gif" alt="Lorenz attractor from the Verilog simulation" width="100%">
-
-</td>
-<td width="50%" valign="top">
-
 ### [st7920-i2c-glcd](https://github.com/naifaljohani/st7920-i2c-glcd)
 A portable C driver for ST7920 128×64 graphic LCDs over a PCF8574 I2C expander, with text, graphics and partial updates.
 
