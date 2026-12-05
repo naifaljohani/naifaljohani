@@ -35,7 +35,7 @@ A Lorenz attractor solver in Verilog that does one fixed-point Euler step per cl
 ### [pic-load](https://github.com/naifaljohani/pic-load)
 An electronic DC load with a PIC microcontroller, a MOSFET power stage and a PC GUI. Open hardware under CERN-OHL-P.
 
-<img src="https://raw.githubusercontent.com/naifaljohani/pic-load/main/Hardware/controlboard.jpg" alt="pic-load control board" width="100%">
+<img src="https://raw.githubusercontent.com/naifaljohani/pic-load/main/docs/job1.gif" alt="pic-load PCB 3D view" width="100%">
 
 </td>
 </tr>
