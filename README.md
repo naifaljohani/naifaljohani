@@ -30,10 +30,10 @@ A Lorenz attractor solver in Verilog that does one fixed-point Euler step per cl
 </td>
 <td width="50%" valign="top">
 
-### [st7920-i2c-glcd](https://github.com/naifaljohani/st7920-i2c-glcd)
-A portable C driver for ST7920 128×64 graphic LCDs over a PCF8574 I2C expander, with text, graphics and partial updates.
+### [udacity-projects](https://github.com/naifaljohani/udacity-projects)
+My projects from the Udacity Flying Car and Autonomous Flight Engineer Nanodegree: a drone mission state machine, A* path planning, cascaded PID control and an EKF estimator.
 
-<img src="https://raw.githubusercontent.com/naifaljohani/st7920-i2c-glcd/main/docs/demo.gif" alt="ST7920 GLCD demo" width="100%">
+<img src="https://raw.githubusercontent.com/naifaljohani/udacity-projects/master/media/motion_planning_flight.gif" alt="udacity-projects motion planning flight" width="100%">
 
 </td>
 </tr>
