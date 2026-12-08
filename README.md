@@ -5,7 +5,7 @@
 <td width="50%" valign="top">
 
 ### [aboalrobotat](https://github.com/naifaljohani/aboalrobotat)
-Lowering the cost by leveraging students' own power banks and smartphones for power and control. A single-board robot with very minimal assembly. An open-source learning platform for basic robotics concepts, based on the ESP32. It builds a 4WD robot and a balancing robot with basic DC motors. It also runs on AA batteries, and is programmed over USB-C.
+Lowering the cost by leveraging students' own power banks and smartphones for power and control. A single-board robot with very minimal assembly. The design is open, so students can build it themselves and keep practicing in their free time. An open-source learning platform for basic robotics concepts, based on the ESP32. It builds a 4WD robot and a balancing robot with basic DC motors. It also runs on AA batteries, and is programmed over USB-C.
 
 <img src="https://raw.githubusercontent.com/naifaljohani/aboalrobotat/main/media/pcb_3d.gif" alt="aboalrobotat PCB 3D view" width="100%">
 
