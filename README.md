@@ -1,4 +1,4 @@
-## Featured projects
+## Open source projects
 
 <table>
 <tr>
