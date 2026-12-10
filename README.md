@@ -13,7 +13,7 @@ Lowering the cost by using existing power banks and smartphones for power and co
 <td width="50%" valign="top">
 
 ### [pic-load](https://github.com/naifaljohani/pic-load)
-An open-source learning platform for mixed-signal and power electronics: an electronic DC load with a PIC microcontroller and a MOSFET power stage.
+An open-source electronic DC load with a PIC microcontroller and a MOSFET power stage.
 
 <img src="https://raw.githubusercontent.com/naifaljohani/pic-load/main/docs/job1.gif" alt="pic-load PCB 3D view" width="100%">
 
